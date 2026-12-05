@@ -1,0 +1,357 @@
+.watchPage {
+  min-height: 100vh;
+  background: #0b0f19;
+  color: white;
+  padding: 40px;
+  font-family: Arial, sans-serif;
+}
+
+.heroSection {
+  max-width: 1200px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #151c2e, #101827);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.heroContent {
+  max-width: 650px;
+  width: 100%;
+  min-width: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #202a42;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.heroContent h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  margin: 20px 0;
+}
+
+.heroContent h1 span {
+  color: #7c5cff;
+}
+
+.heroContent p {
+  color: #aab2c5;
+  font-size: clamp(14px, 2vw, 17px);
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.startBtn {
+  margin-top: 20px;
+  padding: 14px 24px;
+  min-height: 48px;
+  max-width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: #7c5cff;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.startBtn:hover {
+  transform: translateY(-2px);
+}
+
+.heroReward {
+  width: 100%;
+max-width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  background: #171f33;
+  text-align: center;
+}
+
+.rewardIcon {
+  width: 65px;
+  height: 65px;
+  margin: auto;
+  border-radius: 50%;
+  background: #252e49;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroReward p {
+  color: #aab2c5;
+  margin-top: 18px;
+}
+
+.heroReward h2 {
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.progress {
+  height: 8px;
+  background: #30394f;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progressFill {
+  width: 80%;
+  height: 100%;
+  background: #7c5cff;
+}
+
+.heroReward small {
+  display: block;
+  margin-top: 10px;
+  color: #8f98ad;
+}
+
+.statsSection {
+  max-width: 1200px;
+  margin: 30px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.statCard {
+  padding: 25px;
+  border-radius: 18px;
+  background: #151c2e;
+  border: 1px solid #252e49;
+}
+
+.statCard svg {
+  color: #7c5cff;
+}
+
+.statCard p {
+  color: #929bb0;
+  margin: 15px 0 5px;
+}
+
+.statCard h3 {
+  font-size: 24px;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .watchPage {
+    padding: 20px;
+  }
+
+  .heroSection {
+    padding: 30px 20px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heroReward {
+    margin: 0 auto;
+  }
+
+  .heroContent h1 {
+    font-size: 38px;
+  }
+
+  .statsSection {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+ .statsSection {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+  .heroContent h1 {
+    font-size: 32px;
+  }
+    .statCard {
+    padding: 16px;
+  }
+
+  .statCard h3 {
+    font-size: 20px;
+  }
+}
+.adCard {
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.adCard:hover {
+  transform: translateY(-5px);
+  border-color: #7c5cff;
+  box-shadow: 0 10px 30px rgba(124, 92, 255, 0.25);
+}
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .adCard {
+    width: 100%;
+  }
+}
+.statCard {
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.statCard:hover {
+  transform: translateY(-4px);
+  border-color: #7c5cff;
+  box-shadow: 0 10px 30px rgba(124, 92, 255, 0.18);
+}
+
+.infoCard {
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.infoCard:hover {
+  transform: translateY(-4px);
+  border-color: #7c5cff;
+  box-shadow: 0 10px 30px rgba(124, 92, 255, 0.15);
+}
+.infoCard:hover svg {
+  transform: translate(3px, -3px);
+  transition: transform 0.2s ease;
+}
+.adCard button {
+  transition: transform 0.2s ease,
+              box-shadow 0.2s ease,
+              background 0.2s ease;
+}
+
+.adCard button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(124, 92, 255, 0.4);
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.adCard button svg {
+  animation: none;
+}
+
+.adCard button svg.lucide-loader {
+  animation: spin 1s linear infinite;
+}
+.startBtn {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.startBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(124, 92, 255, 0.35);
+}
+
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.adCard {
+  animation: fadeInUp 0.6s ease forwards;
+}
+@keyframes progressGlow {
+  0% {
+    opacity: 0.7;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.7;
+  }
+}
+
+.progressFill {
+  animation: progressGlow 2s ease-in-out infinite;
+}
+
+
+.adCard span:first-of-type {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.adCard span:first-of-type:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(124, 92, 255, 0.25);
+}
+.noAds {
+  background: #151c2e;
+  border: 1px solid #26334a;
+  border-radius: 18px;
+  padding: 40px 20px;
+  text-align: center;
+  color: #aab4c8;
+  margin-top: 20px;
+}
+
+.noAds svg {
+  color: #22c55e;
+  margin-bottom: 15px;
+}
+
+.noAds h3 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.noAds p {
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+.dailyProgress {
+  width: 100%;
+}
+
+@media (max-width: 500px) {
+  .dailyProgress {
+    padding: 18px !important;
+  }
+
+  .dailyProgress h2 {
+    font-size: 18px !important;
+  }
+}
