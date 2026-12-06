@@ -1,16 +1,60 @@
-# React + Vite
+# VELOOP Rewards – Watch Ads Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive and modern rewards dashboard built using React and Vite. Users can explore available ads, track their rewards, and monitor their daily progress.
 
-Currently, two official plugins are available:
+## Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+https://veloop-rewards-sigma.vercel.app
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern and responsive dashboard UI
+- Available ads with reward information
+- Watch Ad buttons and interactive states
+- Earnings and reward statistics
+- Daily progress tracking
+- Reward cards and information sections
+- Responsive layout for different screen sizes
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Vite
+- JavaScript
+- CSS Modules
+- Bootstrap 5
+- Lucide React Icons
+
+## Run Locally
+
+1. Clone the repository:
+
+   `git clone https://github.com/Ramyayadav111/VELOOP-Rewards.git`
+
+2. Open the project folder:
+
+   `cd VELOOP-Rewards`
+
+3. Install dependencies:
+
+   `npm install`
+
+4. Start the development server:
+
+   `npm run dev`
+
+5. Open the local URL shown in the terminal.
+
+## Build
+
+To create a production build:
+
+`npm run build`
+
+## Deployment
+
+Deployed using Vercel.
+
+## Author
+
+Ramya
