@@ -11,8 +11,10 @@ import {
   ArrowUpRight
 } from "lucide-react"
 function WatchAds() {
-
-  const [completedAds, setCompletedAds] = useState([])
+  const [completedAds, setCompletedAds] = useState(() => {
+  const savedAds = localStorage.getItem("completedAds")
+  return savedAds ? JSON.parse(savedAds) : []
+})
   const [loadingAds, setLoadingAds] = useState(true)
   const totalEarned = completedAds.reduce(
   (total, ad) => total + ad.reward,
@@ -20,8 +22,15 @@ function WatchAds() {
 )
 
 
-  const handleAdComplete = (ad) => {
-  setCompletedAds((prev) => [...prev, ad])
+ const handleAdComplete = (ad) => {
+  setCompletedAds((prev) => {
+    if (prev.some((item) => item.title === ad.title)) {
+  return prev
+}
+const updatedAds = [...prev, ad]
+    localStorage.setItem("completedAds", JSON.stringify(updatedAds))
+    return updatedAds
+  })
 }
 useEffect(() => {
   const timer = setTimeout(() => {
@@ -390,6 +399,7 @@ useEffect(() => {
       reward="+38 VE"
       time="30 sec"
       limited={true}
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 1")}
       onComplete={handleAdComplete}
     />
 
@@ -397,6 +407,7 @@ useEffect(() => {
       title="Ad 2"
       reward="+20 VE"
       time="45 sec"
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 2")}
       onComplete={handleAdComplete}
     />
 
@@ -404,6 +415,7 @@ useEffect(() => {
       title="Ad 3"
       reward="+15 VE"
       time="20 sec"
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 3")}
       onComplete={handleAdComplete}
     />
 
@@ -411,6 +423,7 @@ useEffect(() => {
       title="Ad 4"
       reward="+25 VE"
       time="35 sec"
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 4")}
       onComplete={handleAdComplete}
     />
 
@@ -418,6 +431,7 @@ useEffect(() => {
       title="Ad 5"
       reward="+30 VE"
       time="40 sec"
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 5")}
       onComplete={handleAdComplete}
     />
 
@@ -425,6 +439,7 @@ useEffect(() => {
       title="Ad 6"
       reward="+18 VE"
       time="25 sec"
+      isCompleted={completedAds.some((ad) => ad.title === "Ad 6")}
       onComplete={handleAdComplete}
     />
 
@@ -817,9 +832,9 @@ function InfoCard({ icon, title, text }) {
     </div>
   )
 }
-function AdCard({ title, reward, time,limited, onComplete }) {
+function AdCard({ title, reward, time, limited, onComplete, isCompleted }) {
   const [watching, setWatching] = useState(false)
-const [completed, setCompleted] = useState(false)
+const [completed, setCompleted] = useState(isCompleted)
   return (
    <div className={styles.adCard} style={{
       padding: "25px",
