@@ -25,6 +25,25 @@ https://veloop-rewards-sigma.vercel.app
 - Bootstrap 5
 - Lucide React Icons
 
+## Folder Structure
+
+```text
+velop-watch-ads/
+├── public/
+├── src/
+│   ├── pages/
+│   │   ├── WatchAds.jsx
+│   │   └── WatchAds.module.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+
 ## Run Locally
 
 1. Clone the repository:
