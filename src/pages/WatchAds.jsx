@@ -222,7 +222,7 @@ useEffect(() => {
         <StatCard
           icon={<CheckCircle size={25} />}
           title="Weekly Earnings"
-          value="1,260 VE"
+          value="665 VE"
         />
 
       </section>
@@ -538,7 +538,7 @@ useEffect(() => {
     fontSize: "28px",
     margin: "0 0 25px"
   }}>
-    1,260 VE
+  665 VE
   </h3>
 
   <div style={{
