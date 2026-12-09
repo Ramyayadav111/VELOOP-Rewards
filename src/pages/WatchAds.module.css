@@ -355,3 +355,13 @@ body {
     font-size: 18px !important;
   }
 }
+.rewardBadge {
+  width: auto;
+  height: auto;
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

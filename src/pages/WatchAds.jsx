@@ -925,7 +925,7 @@ const [completed, setCompleted] = useState(isCompleted)
 }}>
 
 <span
-  className={styles.rewardIcon}
+  className={styles.rewardBadge}
   style={{
     padding: "7px 14px",
   borderRadius: "20px",
